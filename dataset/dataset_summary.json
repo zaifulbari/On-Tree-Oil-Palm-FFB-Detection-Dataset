@@ -1,0 +1,41 @@
+{
+  "classes": {
+    "0": "Unripe",
+    "1": "Ripe"
+  },
+  "splits": {
+    "train": {
+      "images": 2850,
+      "objects": 8897,
+      "unripe": 6080,
+      "ripe": 2817,
+      "size_MiB": 972.5,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "invalid_annotations": 0
+    },
+    "val": {
+      "images": 353,
+      "objects": 1127,
+      "unripe": 770,
+      "ripe": 357,
+      "size_MiB": 105.21,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "invalid_annotations": 0
+    },
+    "test": {
+      "images": 354,
+      "objects": 1109,
+      "unripe": 759,
+      "ripe": 350,
+      "size_MiB": 118.82,
+      "missing_labels": 0,
+      "orphan_labels": 0,
+      "invalid_annotations": 0
+    }
+  },
+  "total_images": 3557,
+  "total_objects": 11133,
+  "issues_found": 0
+}
