@@ -1,0 +1,5 @@
+split,images,unripe_positive_images,ripe_positive_images,unripe_objects,ripe_objects,total_objects,share_images
+train,2852,2372,1278,6006,2823,8829,0.83221477
+val,290,243,130,614,289,903,0.08462212
+test,285,236,124,608,296,904,0.08316312
+all,3427,2851,1532,7228,3408,10636,1.0

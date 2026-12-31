@@ -1,0 +1,10 @@
+# Keep data archives and untracked research artifacts out of Git.
+/images/
+/labels/
+/data/
+/private_audit/
+/private_release_audit/
+*.zip
+*.7z
+*.tar.gz
+__pycache__/

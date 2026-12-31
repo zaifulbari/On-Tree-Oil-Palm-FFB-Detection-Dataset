@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as follows."
+type: dataset
+title: "OP-FFB-3427: Lineage-Aware On-Tree Oil Palm Fresh Fruit Bunch Maturity Detection Dataset"
+version: "2.0"
+authors:
+  - family-names: "Bahri"
+    given-names: "Zaiful"
+  - family-names: "Risanto"
+    given-names: "Joko"
+  - family-names: "Gussyafri"
+    given-names: "Haji"
+  - family-names: "Septielvira"
+    given-names: "Aulia"
+license: CC-BY-4.0
+url: "https://github.com/zaifulbari/On-Tree-Oil-Palm-FFB-Detection-Dataset"
+keywords:
+  - oil palm
+  - fresh fruit bunch
+  - maturity detection
+  - object detection
+  - YOLO
+  - lineage-aware dataset
